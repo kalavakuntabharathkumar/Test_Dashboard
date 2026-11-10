@@ -1,0 +1,1 @@
+<?xml version="1.0"?><testsuite name="sample" tests="4"><testcase name="test_login" time="0.05"/><testcase name="test_export" time="0.12"/><testcase name="test_filter" time="0.03"/><testcase name="test_permissions" time="0.02"/></testsuite>
